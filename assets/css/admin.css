@@ -1,0 +1,35 @@
+/* WallView AR for WooCommerce: product WallView tab. */
+#woocommerce-product-data ul.wc-tabs li.wallview_options a::before {
+	content: "\f128"; /* dashicons-format-image */
+}
+
+#wallview_product_data .wallview-image-preview {
+	display: block;
+	width: 80px;
+	height: 80px;
+	object-fit: cover;
+	margin: 0 0 8px;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+}
+
+#wallview_product_data .wallview-image-preview[hidden],
+#wallview_product_data .wallview-image-remove[hidden] {
+	display: none;
+}
+
+#wallview_product_data .wallview-image-field .description {
+	display: block;
+	clear: both;
+	margin-top: 6px;
+}
+
+#wallview_product_data .wallview-detected-label {
+	display: inline-block;
+	font-weight: 600;
+	margin-right: 6px;
+}
+
+#wallview_product_data .wallview-settings-link {
+	padding: 0 12px 12px 162px;
+}

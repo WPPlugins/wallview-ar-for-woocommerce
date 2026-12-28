@@ -1,0 +1,517 @@
+# Copyright (C) 2026 Maxi Cards
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: WallView AR for WooCommerce 1.0.0\\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wallview-ar-for-woocommerce\\n"
+"POT-Creation-Date: 2026-12-23 11:51+0000\\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\\n"
+"MIME-Version: 1.0\\n"
+"Content-Type: text/plain; charset=UTF-8\\n"
+"Content-Transfer-Encoding: 8bit\\n"
+"X-Domain: wallview-ar-for-woocommerce\\n"
+
+#. Plugin Name of the plugin
+#: wallview-ar-for-woocommerce.php
+msgid "WallView AR for WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+#: wallview-ar-for-woocommerce.php
+msgid "Lets shoppers see posters, canvases and framed photos on their own wall at their exact size, in 3D and in augmented reality (iPhone and Android). Everything runs in the browser: no account, no external service."
+msgstr ""
+
+#. Author of the plugin
+#: wallview-ar-for-woocommerce.php
+msgid "Maxi Cards"
+msgstr ""
+
+#: includes/class-wallview-frontend.php:154
+msgid "Loading the 3D preview…"
+msgstr ""
+
+#: includes/class-wallview-frontend.php:155
+msgid "Close"
+msgstr ""
+
+#: includes/class-wallview-frontend.php:156
+msgid "3D preview at real size · seen from 3 m"
+msgstr ""
+
+#: includes/class-wallview-frontend.php:157
+msgid "Size"
+msgstr ""
+
+#: includes/class-wallview-frontend.php:158 includes/class-wallview-product-admin.php:147
+msgid "Frame"
+msgstr ""
+
+#: includes/class-wallview-frontend.php:159 includes/class-wallview-product-admin.php:160 includes/class-wallview-settings.php:202
+msgid "Mat"
+msgstr ""
+
+#: includes/class-wallview-frontend.php:160 includes/class-wallview-product-admin.php:163
+msgid "With mat"
+msgstr ""
+
+#: includes/class-wallview-frontend.php:161 includes/class-wallview-product-admin.php:164
+msgid "No mat"
+msgstr ""
+
+#: includes/class-wallview-frontend.php:162
+msgid "None"
+msgstr ""
+
+#: includes/class-wallview-frontend.php:163 includes/class-wallview-product-admin.php:151 includes/class-wallview-settings.php:99
+msgid "Black"
+msgstr ""
+
+#: includes/class-wallview-frontend.php:164 includes/class-wallview-product-admin.php:152 includes/class-wallview-settings.php:100
+msgid "White"
+msgstr ""
+
+#: includes/class-wallview-frontend.php:165 includes/class-wallview-product-admin.php:153 includes/class-wallview-settings.php:101
+msgid "Oak"
+msgstr ""
+
+#. translators: %s: artwork size, e.g. "50 × 70 cm".
+#: includes/class-wallview-frontend.php:167
+#, php-format
+msgid "Artwork %s"
+msgstr ""
+
+#. translators: %s: outside size with the frame, e.g. "64.4 × 84.4 cm".
+#: includes/class-wallview-frontend.php:169
+#, php-format
+msgid "with frame: %s"
+msgstr ""
+
+#. translators: %s: outside size with the mat, e.g. "60 × 80 cm".
+#: includes/class-wallview-frontend.php:171
+#, php-format
+msgid "with mat: %s"
+msgstr ""
+
+#. translators: %s: outside size with the frame and the mat, e.g. "64.4 × 84.4 cm".
+#: includes/class-wallview-frontend.php:173
+#, php-format
+msgid "with frame and mat: %s"
+msgstr ""
+
+#. translators: %s: outside size with the frame and the mat, e.g. "64.4 × 84.4 cm".
+#: includes/class-wallview-frontend.php:174
+msgid "View on your wall (live camera)"
+msgstr ""
+
+#: includes/class-wallview-frontend.php:175
+msgid "Aim at your wall and move the phone slowly: the artwork sticks to the wall at its real size."
+msgstr ""
+
+#: includes/class-wallview-frontend.php:176
+msgid "Starting the camera… Aim at your wall and move the phone slowly."
+msgstr ""
+
+#: includes/class-wallview-frontend.php:177
+msgid "Preparing the 3D file for your iPhone…"
+msgstr ""
+
+#: includes/class-wallview-frontend.php:178
+msgid "Open this page on your phone (Safari on iPhone, Chrome on Android) to see the artwork live on your wall."
+msgstr ""
+
+#: includes/class-wallview-frontend.php:179
+msgid "Live view needs Chrome on Android with “Google Play Services for AR” installed. The 3D preview above is at real size."
+msgstr ""
+
+#: includes/class-wallview-frontend.php:180
+msgid "Live view could not start on this device. The 3D preview above is at real size."
+msgstr ""
+
+#: includes/class-wallview-frontend.php:181
+msgid "Move the phone slowly and aim at a part of the wall with some texture or light."
+msgstr ""
+
+#: includes/class-wallview-frontend.php:182
+msgid "The product picture could not be loaded."
+msgstr ""
+
+#: includes/class-wallview-frontend.php:183
+msgid "The 3D preview could not be prepared on this browser."
+msgstr ""
+
+#: includes/class-wallview-frontend.php:184
+msgid "Choose a size to see it on your wall."
+msgstr ""
+
+#: includes/class-wallview-frontend.php:185
+msgid "Your camera image never leaves your phone."
+msgstr ""
+
+#: includes/class-wallview-frontend.php:186
+msgid "Preview on your wall"
+msgstr ""
+
+#. translators: %s: size, e.g. "50 × 70 cm".
+#: includes/class-wallview-frontend.php:188
+#, php-format
+msgid "Size shown: %s"
+msgstr ""
+
+#: includes/class-wallview-options.php:133 includes/class-wallview-settings.php:138 blocks/button/index.js:13
+msgid "View on your wall"
+msgstr ""
+
+#: includes/class-wallview-product-admin.php:43
+msgid "Choose the artwork picture"
+msgstr ""
+
+#: includes/class-wallview-product-admin.php:44
+msgid "Use this picture"
+msgstr ""
+
+#: includes/class-wallview-product-admin.php:58 includes/class-wallview-settings.php:38
+msgid "WallView"
+msgstr ""
+
+#: includes/class-wallview-product-admin.php:77
+msgid "WallView button"
+msgstr ""
+
+#: includes/class-wallview-product-admin.php:79 includes/class-wallview-product-admin.php:92 includes/class-wallview-product-admin.php:149 includes/class-wallview-product-admin.php:162
+msgid "Default (WallView settings)"
+msgstr ""
+
+#: includes/class-wallview-product-admin.php:80
+msgid "Show"
+msgstr ""
+
+#: includes/class-wallview-product-admin.php:81
+msgid "Hide"
+msgstr ""
+
+#: includes/class-wallview-product-admin.php:84
+msgid "The button needs a picture and a size."
+msgstr ""
+
+#: includes/class-wallview-product-admin.php:90
+msgid "Type"
+msgstr ""
+
+#: includes/class-wallview-product-admin.php:93
+msgid "Poster or print"
+msgstr ""
+
+#: includes/class-wallview-product-admin.php:94
+msgid "Stretched canvas"
+msgstr ""
+
+#: includes/class-wallview-product-admin.php:95
+msgid "Framed photo"
+msgstr ""
+
+#: includes/class-wallview-product-admin.php:100
+msgid "Artwork size"
+msgstr ""
+
+#: includes/class-wallview-product-admin.php:101
+msgid "Leave empty to use the WooCommerce width × height, or the size of each variation (WallView size, dimensions or a size attribute such as “50 x 70 cm”)."
+msgstr ""
+
+#: includes/class-wallview-product-admin.php:105
+msgid "Width"
+msgstr ""
+
+#: includes/class-wallview-product-admin.php:116
+msgid "Height"
+msgstr ""
+
+#: includes/class-wallview-product-admin.php:127
+msgid "Unit"
+msgstr ""
+
+#: includes/class-wallview-product-admin.php:129
+msgid "cm"
+msgstr ""
+
+#: includes/class-wallview-product-admin.php:130
+msgid "mm"
+msgstr ""
+
+#: includes/class-wallview-product-admin.php:131
+msgid "inches"
+msgstr ""
+
+#: includes/class-wallview-product-admin.php:138
+msgid "Size includes the frame"
+msgstr ""
+
+#: includes/class-wallview-product-admin.php:139
+msgid "Tick it if the sizes of this product are the outside of the frame (otherwise the frame and the mat are added around the artwork)."
+msgstr ""
+
+#: includes/class-wallview-product-admin.php:150 includes/class-wallview-settings.php:98
+msgid "No frame"
+msgstr ""
+
+#: includes/class-wallview-product-admin.php:171
+msgid "WallView settings (button, defaults, units)"
+msgstr ""
+
+#: includes/class-wallview-product-admin.php:185
+msgid "Size found"
+msgstr ""
+
+#: includes/class-wallview-product-admin.php:187
+msgid "none yet: the button is hidden (add a size, or check the product picture and the WallView button setting)."
+msgstr ""
+
+#. translators: 1: variations with a size, 2: all variations.
+#: includes/class-wallview-product-admin.php:196
+#, php-format
+msgid "%1$d of %2$d variations have a size."
+msgstr ""
+
+#: includes/class-wallview-product-admin.php:199 includes/class-wallview-product-admin.php:244
+msgid "WallView size"
+msgstr ""
+
+#: includes/class-wallview-product-admin.php:200 includes/class-wallview-settings.php:237
+msgid "WooCommerce dimensions"
+msgstr ""
+
+#: includes/class-wallview-product-admin.php:201
+msgid "size attribute"
+msgstr ""
+
+#. translators: 1: size, 2: where it comes from.
+#: includes/class-wallview-product-admin.php:205
+#, php-format
+msgid "%1$s (from: %2$s)"
+msgstr ""
+
+#: includes/class-wallview-product-admin.php:218
+msgid "Artwork picture"
+msgstr ""
+
+#: includes/class-wallview-product-admin.php:225
+msgid "Choose a picture"
+msgstr ""
+
+#: includes/class-wallview-product-admin.php:226
+msgid "Use the product image"
+msgstr ""
+
+#: includes/class-wallview-product-admin.php:227
+msgid "Optional: the flat artwork file (no mock-up, no frame). By default the main product image is used."
+msgstr ""
+
+#: includes/class-wallview-product-admin.php:245
+msgid "e.g. 50 x 70 cm or 12 x 16 in"
+msgstr ""
+
+#: includes/class-wallview-product-admin.php:247
+msgid "Artwork size shown by WallView. Leave empty to use the dimensions or the size attribute of this variation."
+msgstr ""
+
+#: includes/class-wallview-settings.php:105
+msgid "WallView: see it on your wall"
+msgstr ""
+
+#: includes/class-wallview-settings.php:107
+msgid "Shoppers see the artwork on their own wall at its exact size, in 3D and in augmented reality. The button appears on products that have a picture and a size (WallView size, WooCommerce width × height, or a size attribute such as “50 x 70 cm”). Everything runs in the shopper’s browser: no account, no external service, no data sent anywhere."
+msgstr ""
+
+#: includes/class-wallview-settings.php:111
+msgid "Products"
+msgstr ""
+
+#: includes/class-wallview-settings.php:116
+msgid "Every product with a picture and a size"
+msgstr ""
+
+#: includes/class-wallview-settings.php:117
+msgid "Only products set to “Show” in their WallView tab"
+msgstr ""
+
+#: includes/class-wallview-settings.php:121
+msgid "Button position"
+msgstr ""
+
+#: includes/class-wallview-settings.php:125
+msgid "Block themes: the WallView button block is also added after the add-to-cart block (except in Manual mode) and can be moved in the Site Editor. The button never appears twice."
+msgstr ""
+
+#: includes/class-wallview-settings.php:127
+msgid "After the add-to-cart button"
+msgstr ""
+
+#: includes/class-wallview-settings.php:128
+msgid "Before the add-to-cart button"
+msgstr ""
+
+#: includes/class-wallview-settings.php:129
+msgid "Before the product meta (SKU, categories)"
+msgstr ""
+
+#: includes/class-wallview-settings.php:130
+msgid "Manual: [wallview] shortcode or WallView block only"
+msgstr ""
+
+#: includes/class-wallview-settings.php:134
+msgid "Button text"
+msgstr ""
+
+#: includes/class-wallview-settings.php:141
+msgid "Button colour"
+msgstr ""
+
+#: includes/class-wallview-settings.php:148
+msgid "Button text colour"
+msgstr ""
+
+#: includes/class-wallview-settings.php:155
+msgid "Size on the button"
+msgstr ""
+
+#: includes/class-wallview-settings.php:156
+msgid "Show the size under the button text (it follows the chosen variation)"
+msgstr ""
+
+#: includes/class-wallview-settings.php:166
+msgid "Artwork"
+msgstr ""
+
+#: includes/class-wallview-settings.php:168
+msgid "Defaults for every product. Each product can change them in its WallView tab."
+msgstr ""
+
+#: includes/class-wallview-settings.php:172
+msgid "Default type"
+msgstr ""
+
+#: includes/class-wallview-settings.php:177
+msgid "Poster or print (0.5 cm thick)"
+msgstr ""
+
+#: includes/class-wallview-settings.php:178
+msgid "Stretched canvas (3 cm, wrapped edges)"
+msgstr ""
+
+#: includes/class-wallview-settings.php:179
+msgid "Framed photo (always framed)"
+msgstr ""
+
+#: includes/class-wallview-settings.php:183
+msgid "Default frame"
+msgstr ""
+
+#: includes/class-wallview-settings.php:190
+msgid "Frame width (cm)"
+msgstr ""
+
+#: includes/class-wallview-settings.php:203
+msgid "Add a white mat (passe-partout) around the artwork by default"
+msgstr ""
+
+#: includes/class-wallview-settings.php:209
+msgid "Mat width (cm)"
+msgstr ""
+
+#: includes/class-wallview-settings.php:221
+msgid "Shopper choice"
+msgstr ""
+
+#: includes/class-wallview-settings.php:222
+msgid "Let shoppers try the frames and the mat in the preview (posters and framed photos)"
+msgstr ""
+
+#: includes/class-wallview-settings.php:232
+msgid "Sizes and units"
+msgstr ""
+
+#: includes/class-wallview-settings.php:238
+msgid "Use the product width × height (Shipping tab) as the artwork size when no WallView size is set. Untick it if your dimensions are those of the parcel."
+msgstr ""
+
+#: includes/class-wallview-settings.php:244
+msgid "Units shown"
+msgstr ""
+
+#: includes/class-wallview-settings.php:249
+msgid "As written on the product (cm or inches)"
+msgstr ""
+
+#: includes/class-wallview-settings.php:250
+msgid "Always centimetres"
+msgstr ""
+
+#: includes/class-wallview-settings.php:251
+msgid "Always inches"
+msgstr ""
+
+#: includes/class-wallview-settings.php:259
+msgid "Augmented reality"
+msgstr ""
+
+#: includes/class-wallview-settings.php:261
+msgid "iPhone and iPad use AR Quick Look; Android uses WebXR in Chrome. The 3D file is made in the shopper’s browser."
+msgstr ""
+
+#: includes/class-wallview-settings.php:265
+msgid "iPhone placement"
+msgstr ""
+
+#: includes/class-wallview-settings.php:270
+msgid "Walls only (recommended)"
+msgstr ""
+
+#: includes/class-wallview-settings.php:271
+msgid "Wall or floor (shopper’s choice)"
+msgstr ""
+
+#: wallview-ar-for-woocommerce.php:67
+msgid "WallView AR for WooCommerce needs WooCommerce to be installed and active."
+msgstr ""
+
+#: wallview-ar-for-woocommerce.php:78
+msgid "Settings"
+msgstr ""
+
+#: blocks/button/index.js:14
+msgid "Shown on products that have a picture and a size."
+msgstr ""
+
+#: blocks/button/block.json
+msgctxt "block title"
+msgid "WallView button"
+msgstr ""
+
+#: blocks/button/block.json
+msgctxt "block description"
+msgid "Shows the “View on your wall” button of the current product: 3D and augmented reality preview at the exact size."
+msgstr ""
+
+#: blocks/button/block.json
+msgctxt "block keyword"
+msgid "augmented reality"
+msgstr ""
+
+#: blocks/button/block.json
+msgctxt "block keyword"
+msgid "ar"
+msgstr ""
+
+#: blocks/button/block.json
+msgctxt "block keyword"
+msgid "3d"
+msgstr ""
+
+#: blocks/button/block.json
+msgctxt "block keyword"
+msgid "wall art"
+msgstr ""
+
+#: blocks/button/block.json
+msgctxt "block keyword"
+msgid "poster"
+msgstr ""

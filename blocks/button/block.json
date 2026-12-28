@@ -1,0 +1,33 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wallview/button",
+	"version": "1.0.0",
+	"title": "WallView button",
+	"category": "widgets",
+	"icon": "format-image",
+	"description": "Shows the “View on your wall” button of the current product: 3D and augmented reality preview at the exact size.",
+	"keywords": [ "augmented reality", "ar", "3d", "wall art", "poster" ],
+	"textdomain": "wallview-ar-for-woocommerce",
+	"usesContext": [ "postId", "postType" ],
+	"attributes": {
+		"productId": {
+			"type": "integer",
+			"default": 0
+		}
+	},
+	"supports": {
+		"html": false,
+		"multiple": false,
+		"spacing": {
+			"margin": true
+		}
+	},
+	"blockHooks": {
+		"woocommerce/add-to-cart-form": "after",
+		"woocommerce/add-to-cart-with-options": "after"
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./editor.css",
+	"render": "file:./render.php"
+}

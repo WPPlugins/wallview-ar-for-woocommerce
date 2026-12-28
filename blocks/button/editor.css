@@ -1,0 +1,22 @@
+.wallview-block-preview {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	align-items: flex-start;
+}
+
+.wallview-block-preview__button {
+	display: inline-flex;
+	align-items: center;
+	min-height: 48px;
+	padding: 0 22px;
+	border-radius: 10px;
+	background: #111;
+	color: #fff;
+	font-weight: 600;
+}
+
+.wallview-block-preview__note {
+	font-size: 12px;
+	opacity: 0.7;
+}

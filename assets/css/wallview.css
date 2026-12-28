@@ -1,0 +1,313 @@
+/* WallView AR for WooCommerce: button and viewer. Colours of the button come from the settings (--wallview-bg, --wallview-fg). */
+
+.wallview-wrap {
+	margin: 14px 0;
+	clear: both;
+}
+
+.wallview-wrap .wallview-button {
+	display: inline-flex;
+	align-items: center;
+	gap: 10px;
+	min-height: 48px;
+	max-width: 100%;
+	margin: 0;
+	padding: 9px 20px;
+	border: 0;
+	border-radius: 10px;
+	background: var(--wallview-bg, #111);
+	color: var(--wallview-fg, #fff);
+	font: inherit;
+	font-weight: 600;
+	line-height: 1.25;
+	text-align: left;
+	text-decoration: none;
+	cursor: pointer;
+	box-shadow: none;
+}
+
+.wallview-wrap .wallview-button:hover,
+.wallview-wrap .wallview-button:focus {
+	background: var(--wallview-bg, #111);
+	color: var(--wallview-fg, #fff);
+	filter: brightness(1.12);
+}
+
+.wallview-wrap .wallview-button:focus-visible {
+	outline: 2px solid var(--wallview-bg, #111);
+	outline-offset: 3px;
+}
+
+.wallview-icon {
+	flex: 0 0 auto;
+}
+
+.wallview-button-label {
+	display: flex;
+	flex-direction: column;
+}
+
+.wallview-button-size {
+	font-size: 0.82em;
+	font-weight: 400;
+	opacity: 0.85;
+}
+
+/* ---------- dialog ---------- */
+html.wallview-open,
+html.wallview-open body {
+	overflow: hidden;
+}
+
+.wallview-dialog {
+	width: min(1040px, calc(100vw - 32px));
+	max-width: none;
+	max-height: calc(100vh - 32px);
+	margin: auto;
+	padding: 0;
+	border: 0;
+	border-radius: 16px;
+	background: #fff;
+	color: #141414;
+	box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+	overflow: auto;
+	font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.wallview-dialog[open] {
+	display: block;
+}
+
+.wallview-dialog:not([open]) {
+	display: none;
+}
+
+.wallview-dialog::backdrop {
+	background: rgba(20, 20, 20, 0.55);
+}
+
+.wallview-dialog-inner {
+	position: relative;
+	padding: 16px;
+}
+
+.wallview-close {
+	position: absolute;
+	top: 8px;
+	right: 8px;
+	z-index: 2;
+	width: 40px;
+	height: 40px;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	border-radius: 999px;
+	background: rgba(255, 255, 255, 0.92);
+	color: #141414;
+	font-size: 28px;
+	line-height: 40px;
+	text-align: center;
+	cursor: pointer;
+}
+
+.wallview-close:focus-visible {
+	outline: 2px solid #141414;
+}
+
+.wallview-loading {
+	margin: 48px 0;
+	text-align: center;
+	color: #6b6b6b;
+}
+
+.wallview-viewer {
+	display: grid;
+	gap: 16px;
+	grid-template-columns: 1fr;
+}
+
+.wallview-head {
+	padding-right: 44px;
+}
+
+.wallview-title {
+	margin: 0;
+	font-size: 18px;
+	line-height: 1.3;
+	letter-spacing: 0;
+}
+
+.wallview-stage {
+	position: relative;
+}
+
+.wallview-stage model-viewer {
+	display: block;
+	width: 100%;
+	height: auto;
+	aspect-ratio: 1 / 1;
+	max-height: 58vh;
+	border-radius: 12px;
+	background: radial-gradient(120% 90% at 50% 35%, #f3f0eb 0%, #ebe7e0 60%, #ddd7ce 100%);
+	--poster-color: transparent;
+}
+
+.wallview-badge {
+	position: absolute;
+	left: 10px;
+	top: 10px;
+	padding: 4px 8px;
+	border-radius: 8px;
+	background: rgba(255, 255, 255, 0.9);
+	color: #6b6b6b;
+	font-size: 12px;
+}
+
+.wallview-dim {
+	padding: 2px 8px;
+	border: 1px solid #e3e0da;
+	border-radius: 999px;
+	background: rgba(255, 255, 255, 0.94);
+	color: #141414;
+	font-size: 12px;
+	font-weight: 600;
+	white-space: nowrap;
+	pointer-events: none;
+}
+
+.wallview-hidden {
+	display: none !important;
+}
+
+.wallview-panel {
+	display: grid;
+	gap: 14px;
+	align-content: start;
+}
+
+.wallview-label {
+	margin-bottom: 6px;
+	color: #6b6b6b;
+	font-size: 12px;
+	font-weight: 700;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+}
+
+.wallview-chips {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.wallview-dialog .wallview-chip {
+	min-height: 40px;
+	margin: 0;
+	padding: 8px 12px;
+	border: 1px solid #e3e0da;
+	border-radius: 999px;
+	background: #fff;
+	color: #141414;
+	font: inherit;
+	font-size: 14px;
+	cursor: pointer;
+}
+
+.wallview-dialog .wallview-chip[aria-pressed="true"] {
+	border-color: #111;
+	box-shadow: inset 0 0 0 1px #111;
+	font-weight: 600;
+}
+
+.wallview-summary {
+	margin: 0;
+	font-size: 14px;
+}
+
+.wallview-dialog .wallview-ar {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 10px;
+	width: 100%;
+	min-height: 54px;
+	margin: 0;
+	border: 0;
+	border-radius: 12px;
+	background: var(--wallview-bg, #111);
+	color: var(--wallview-fg, #fff);
+	font: inherit;
+	font-size: 17px;
+	font-weight: 650;
+	cursor: pointer;
+}
+
+.wallview-dialog .wallview-ar[disabled] {
+	opacity: 0.55;
+	cursor: progress;
+}
+
+.wallview-status {
+	min-height: 1.4em;
+	margin: 0;
+	color: #6b6b6b;
+	font-size: 14px;
+}
+
+.wallview-status.wallview-warn {
+	color: #9a3b00;
+}
+
+.wallview-privacy {
+	margin: 0;
+	color: #6b6b6b;
+	font-size: 12px;
+}
+
+@media (min-width: 860px) {
+	.wallview-dialog-inner {
+		padding: 20px;
+	}
+
+	.wallview-viewer {
+		grid-template-columns: 1.3fr 1fr;
+		grid-template-areas: "head head" "stage panel";
+		align-items: start;
+	}
+
+	.wallview-head {
+		grid-area: head;
+	}
+
+	.wallview-stage {
+		grid-area: stage;
+	}
+
+	.wallview-panel {
+		grid-area: panel;
+	}
+
+	.wallview-stage model-viewer {
+		aspect-ratio: 5 / 4;
+		max-height: 70vh;
+	}
+}
+
+@media (max-width: 600px) {
+	.wallview-dialog {
+		width: 100vw;
+		max-height: 100vh;
+		height: 100%;
+		border-radius: 0;
+	}
+
+	.wallview-dialog-inner {
+		padding: 12px;
+	}
+
+	.wallview-dialog .wallview-chip {
+		min-height: 38px;
+		padding: 7px 10px;
+		font-size: 13.5px;
+	}
+}
